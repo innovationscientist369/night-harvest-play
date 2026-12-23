@@ -39,7 +39,8 @@ h2{margin:22px 0 10px;font-size:12px;letter-spacing:.16em;text-transform:upperca
 .tb{position:absolute;border-radius:50%;border:2px solid var(--beam);color:var(--text);font-weight:700;font-size:13px;letter-spacing:.06em;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;touch-action:none;background:linear-gradient(to top,rgba(196,181,255,.4) var(--p,100%),rgba(15,20,36,.72) var(--p,100%))}
 .tb small{font-size:10px;font-weight:500;color:var(--dim);letter-spacing:.04em}
 .tb:active,.tb.on{background:rgba(196,181,255,.5)}
-#touch{width:250px;height:230px}
+#touch{width:250px;height:230px;pointer-events:none}
+#touch .tb{pointer-events:auto}
 #bg{right:0;bottom:0;width:92px;height:92px}#ba{right:102px;bottom:100px;width:64px;height:64px;border-color:#ffd479}
 #b1,#b2,#b3{width:62px;height:62px}#b1{right:100px;bottom:4px;border-color:#6fb7ff}#b2{right:176px;bottom:4px;border-color:#ff5a3c}#b3{right:176px;bottom:76px;border-color:#7be07a}
 #pausecontrols{display:none;position:absolute;z-index:2;left:50%;top:calc(50% + 45px);transform:translateX(-50%);gap:8px;justify-content:center;flex-wrap:wrap;width:min(95%,600px)}
